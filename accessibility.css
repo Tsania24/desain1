@@ -1,0 +1,284 @@
+/* --- Accessibility Floating Button --- */
+#acc-fab {
+    position: fixed;
+    bottom: 100px;
+    right: 30px; /* Changed to right as per common UX, or left if preferred */
+    width: 60px;
+    height: 60px;
+    background-color: #EE5A36; /* Orange Primary */
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 9999;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 3px solid #fff;
+}
+
+/* #acc-fab:hover {
+    transform: scale(1.1) rotate(15deg);
+} */
+
+#acc-fab svg {
+    width: 32px;
+    height: 32px;
+    fill: white;
+}
+
+/* --- Accessibility Menu --- */
+#acc-menu {
+    position: fixed;
+    width: 320px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    z-index: 9998;
+    overflow: hidden;
+    display: none; /* Hidden by default */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+#acc-menu.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.acc-header {
+    background-color: #EE5A36;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.acc-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.acc-close {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    display: flex;
+}
+
+.acc-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.acc-body {
+    padding: 15px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.acc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Feature Buttons */
+.acc-btn {
+    background-color: #f3f4f6;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+    gap: 8px;
+    color: #374151;
+}
+
+.acc-btn:hover {
+    background-color: #e5e7eb;
+}
+
+.acc-btn.active {
+    background-color: #fff7ed;
+    border-color: #EE5A36;
+    color: #EE5A36;
+}
+
+.acc-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.acc-btn-label {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* Reset Button */
+.acc-reset-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #ef4444; /* Red */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.acc-reset-btn:hover {
+    background-color: #dc2626;
+}
+
+/* --- Accessibility Utility Classes (The heavy lifting) --- */
+
+/* 0. Font Size / Zoom */
+html.acc-zoom-70 body { zoom: 0.7; }
+html.acc-zoom-80 body { zoom: 0.8; }
+html.acc-zoom-90 body { zoom: 0.9; }
+html.acc-zoom-110 body { zoom: 1.1; }
+html.acc-zoom-120 body { zoom: 1.2; }
+html.acc-zoom-130 body { zoom: 1.3; }
+html.acc-zoom-140 body { zoom: 1.4; }
+html.acc-zoom-150 body { zoom: 1.5; }
+html.acc-zoom-160 body { zoom: 1.6; }
+html.acc-zoom-170 body { zoom: 1.7; }
+html.acc-zoom-180 body { zoom: 1.8; }
+html.acc-zoom-190 body { zoom: 1.9; }
+html.acc-zoom-200 body { zoom: 2.0; }
+
+/* 1. Grayscale */
+html.acc-grayscale {
+    filter: grayscale(100%) !important;
+}
+
+/* 2. High Contrast */
+html.acc-high-contrast {
+    filter: contrast(150%);
+}
+html.acc-high-contrast body {
+    background-color: #000 !important;
+    color: #ff0 !important;
+}
+html.acc-high-contrast * {
+    background-color: #000 !important;
+    color: #ff0 !important;
+    border-color: #ff0 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+html.acc-high-contrast img,
+html.acc-high-contrast svg {
+    filter: grayscale(100%) contrast(150%);
+}
+
+/* 3. Hide Images */
+html.acc-hide-images img,
+html.acc-hide-images [style*="background-image"] {
+    opacity: 0 !important;
+    visibility: hidden !important;
+}
+
+/* 4. Text Alignment */
+html.acc-align-left * { text-align: left !important; }
+html.acc-align-center * { text-align: center !important; }
+html.acc-align-right * { text-align: right !important; }
+html.acc-align-justify * { text-align: justify !important; }
+
+/* 5. Readable Font */
+html.acc-readable-font body,
+html.acc-readable-font * {
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* 6. Line Height */
+html.acc-line-height-1 * { line-height: 1.5 !important; }
+html.acc-line-height-2 * { line-height: 2.0 !important; }
+
+/* 7. Letter Spacing */
+html.acc-spacing-1 * { letter-spacing: 0.1em !important; }
+html.acc-spacing-2 * { letter-spacing: 0.2em !important; }
+
+/* 8. Highlight Links */
+html.acc-highlight-links a {
+    text-decoration: underline !important;
+    background-color: yellow !important;
+    color: black !important;
+    font-weight: bold !important;
+}
+
+/* 9. Big Cursor */
+html.acc-cursor-big,
+html.acc-cursor-big * {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24' fill='black' stroke='white' stroke-width='2'%3E%3Cpath d='M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z'/%3E%3C/svg%3E"), auto !important;
+}
+
+/* 10. Pause Animations */
+html.acc-pause-animations * {
+    animation-play-state: paused !important;
+    transition: none !important;
+}
+
+/* 11. Light Background (Force White) */
+html.acc-light-bg body {
+    background-color: white !important;
+    color: black !important;
+}
+html.acc-light-bg * {
+    background-color: white !important;
+    color: black !important;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 480px) {
+    #acc-menu {
+        width: calc(100% - 40px); /* 20px padding on each side */
+        left: 20px; 
+        right: 20px;
+        bottom: 110px; /* Above FAB (bottom: 100px + some space) */
+        transform: translateY(20px);
+        max-height: 60vh; /* Prevent covering too much */
+    }
+
+    #acc-menu.show {
+        display: flex !important; /* Force flex for layout */
+        flex-direction: column;
+        transform: translateY(0);
+        max-height: 65vh; /* Increase slightly and limit total height */
+    }
+
+    #acc-menu .acc-body {
+        flex: 1; /* Take remaining height */
+        overflow-y: auto; /* Scroll internally */
+        max-height: none !important; /* Remove desktop limit */
+        padding-bottom: 20px; /* Ensure space for scroll/button */
+    }
+    
+    #acc-fab {
+        bottom: 90px; /* Adjusted to fit nicely above bottom nav */
+        right: 20px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    #acc-fab svg {
+        width: 24px;
+        height: 24px;
+    }
+}

@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi Desa</title>
+    <!-- Importing modern font (Outfit) from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="accessibility.css">
+</head>
+
+<body>
+    <!-- Main Navigation Bar -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="index.html" class="nav-logo">
+                <img src="img/logo.png" alt="Desa Ketegan" style="height: 40px; width: auto;">
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Beranda</a>
+                </li>
+
+                <!-- Profil Desa with Standard Dropdown -->
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">Profil Desa <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Visi & Misi</a></li>
+                        <li><a href="struktur.html">Struktur Organisasi</a></li>
+                        <li><a href="#">Lembaga Desa</a></li>
+                        <li><a href="#">Sejarah Desa</a></li>
+                    </ul>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="berita.html" class="nav-link">Berita</a>
+                </li>
+
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">Fitur & Layanan <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Pengumuman</a></li>
+                        <li><a href="agenda.html">Agenda</a></li>
+                        <li><a href="laporan.html">Laporan</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a href="galeri.html" class="nav-link">Galeri</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#kontak" class="nav-link">Kontak</a>
+                </li>
+
+                <!-- "Semua" Mega Menu Trigger -->
+                <li class="nav-item has-mega-menu">
+                    <a href="#" class="nav-link">Semua <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    
+                    <div class="mega-menu light-theme">
+                        <div class="mega-container">
+                            <!-- Sidebar -->
+                            <div class="mega-sidebar">
+                                <a href="#" class="sidebar-link active" data-target="mega-profil">
+                                    <span>Profil & Pemerintahan</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                                </a>
+                                <a href="#" class="sidebar-link" data-target="mega-layanan">
+                                    <span>Layanan & Informasi</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                                </a>
+                                <a href="#" class="sidebar-link" data-target="mega-publikasi">
+                                    <span>Berita & Galeri</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                                </a>
+                            </div>
+
+                            <!-- Content Area -->
+                            <div class="mega-content-area">
+                                <!-- Grid 1: Profil & Pemerintahan -->
+                                <div class="mega-content-grid active" id="mega-profil">
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Profil</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="#">Visi & Misi</a></li>
+                                            <li><a href="#">Sejarah Desa</a></li>
+                                            <li><a href="#">Peta Wilayah</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Pemerintahan</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="#">Kepala Desa</a></li>
+                                            <li><a href="#">Perangkat Desa</a></li>
+                                            <li><a href="#">BPD</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Lembaga</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="#">Karang Taruna</a></li>
+                                            <li><a href="#">PKK</a></li>
+                                            <li><a href="#">LPMD</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!-- Grid 2: Layanan -->
+                                <div class="mega-content-grid" id="mega-layanan">
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Fitur</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="#">Pengumuman</a></li>
+                                            <li><a href="agenda.html">Kalender Kegiatan</a></li>
+                                            <li><a href="laporan.html">Laporan Desa</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Layanan Publik</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="#">Administrasi KTP</a></li>
+                                            <li><a href="#">Kartu Keluarga</a></li>
+                                            <li><a href="#">Surat Keterangan</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!-- Grid 3: Berita & Galeri -->
+                                <div class="mega-content-grid" id="mega-publikasi">
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Berita</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="berita.html">Berita Terbaru</a></li>
+                                            <li><a href="#">Pengumuman</a></li>
+                                            <li><a href="#">Artikel</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-col">
+                                        <h4 class="mega-heading">Media</h4>
+                                        <ul class="mega-list">
+                                            <li><a href="#">Galeri Foto</a></li>
+                                            <li><a href="#">Video Profil</a></li>
+                                            <li><a href="#">Unduhan</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- Right Actions (e.g., Theme Toggle, Contact) -->
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <a href="https://sapawarga.pasuruankab.go.id/" class="btn-more btn-desa-digital" style="padding: 10px 24px; min-width: auto; border-radius: 50px;">
+                    <span style="font-size: 14px;">Desa Digital</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <!-- Hamburger Button (Mobile Only) -->
+                <button id="hamburger-btn" class="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Mobile Nav Overlay -->
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer">
+        <div class="mobile-drawer-header">
+            <a href="index.html" class="nav-logo">
+                <img src="img/logo.png" alt="Desa Ketegan" style="height: 36px; width: auto;">
+            </a>
+            <button id="close-drawer" class="close-drawer-btn" aria-label="Close menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <nav class="mobile-nav-content">
+            <a href="index.html" class="mobile-nav-link">Beranda</a>
+            <!-- Profil Accordion -->
+            <div class="mobile-accordion">
+                <button class="mobile-accordion-btn">
+                    Profil Desa
+                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="mobile-accordion-body">
+                    <a href="#" class="mobile-sub-link">Visi &amp; Misi</a>
+                    <a href="struktur.html" class="mobile-sub-link">Struktur Organisasi</a>
+                    <a href="#" class="mobile-sub-link">Lembaga Desa</a>
+                    <a href="#" class="mobile-sub-link">Sejarah Desa</a>
+                </div>
+            </div>
+            <a href="berita.html" class="mobile-nav-link">Berita</a>
+            <!-- Fitur Accordion -->
+            <div class="mobile-accordion">
+                <button class="mobile-accordion-btn">
+                    Fitur &amp; Layanan
+                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="mobile-accordion-body">
+                    <a href="#" class="mobile-sub-link">Pengumuman</a>
+                    <a href="agenda.html" class="mobile-sub-link">Agenda</a>
+                    <a href="laporan.html" class="mobile-sub-link">Laporan</a>
+                </div>
+            </div>
+            <a href="galeri.html" class="mobile-nav-link">Galeri</a>
+            <a href="#kontak" class="mobile-nav-link">Kontak</a>
+
+            <!-- Semua Mega Menu Accordion (Mobile) -->
+            <div class="mobile-accordion mobile-mega-accordion">
+                <button class="mobile-accordion-btn mobile-mega-btn">
+                    <span class="mobile-mega-btn-label">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mobile-mega-grid-icon"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                        Semua Menu
+                    </span>
+                    <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="mobile-accordion-body mobile-mega-body">
+
+                    <!-- Sub-group: Profil & Pemerintahan -->
+                    <div class="mobile-mega-group">
+                        <button class="mobile-mega-group-btn">
+                            <span>Profil &amp; Pemerintahan</span>
+                            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="mobile-mega-group-body">
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Profil</span>
+                                <a href="#" class="mobile-sub-link">Visi &amp; Misi</a>
+                                <a href="#" class="mobile-sub-link">Sejarah Desa</a>
+                                <a href="#" class="mobile-sub-link">Peta Wilayah</a>
+                            </div>
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Pemerintahan</span>
+                                <a href="#" class="mobile-sub-link">Kepala Desa</a>
+                                <a href="#" class="mobile-sub-link">Perangkat Desa</a>
+                                <a href="#" class="mobile-sub-link">BPD</a>
+                            </div>
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Lembaga</span>
+                                <a href="#" class="mobile-sub-link">Karang Taruna</a>
+                                <a href="#" class="mobile-sub-link">PKK</a>
+                                <a href="#" class="mobile-sub-link">LPMD</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sub-group: Layanan & Informasi -->
+                    <div class="mobile-mega-group">
+                        <button class="mobile-mega-group-btn">
+                            <span>Layanan &amp; Informasi</span>
+                            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="mobile-mega-group-body">
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Fitur</span>
+                                <a href="#" class="mobile-sub-link">Pengumuman</a>
+                                <a href="agenda.html" class="mobile-sub-link">Kalender Kegiatan</a>
+                                <a href="laporan.html" class="mobile-sub-link">Laporan Desa</a>
+                            </div>
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Layanan Publik</span>
+                                <a href="#" class="mobile-sub-link">Administrasi KTP</a>
+                                <a href="#" class="mobile-sub-link">Kartu Keluarga</a>
+                                <a href="#" class="mobile-sub-link">Surat Keterangan</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sub-group: Berita & Galeri -->
+                    <div class="mobile-mega-group">
+                        <button class="mobile-mega-group-btn">
+                            <span>Berita &amp; Galeri</span>
+                            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="mobile-mega-group-body">
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Berita</span>
+                                <a href="berita.html" class="mobile-sub-link">Berita Terbaru</a>
+                                <a href="#" class="mobile-sub-link">Pengumuman</a>
+                                <a href="#" class="mobile-sub-link">Artikel</a>
+                            </div>
+                            <div class="mobile-mega-section">
+                                <span class="mobile-mega-heading">Media</span>
+                                <a href="#" class="mobile-sub-link">Galeri Foto</a>
+                                <a href="#" class="mobile-sub-link">Video Profil</a>
+                                <a href="#" class="mobile-sub-link">Unduhan</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+        <div class="mobile-drawer-footer">
+            <a href="https://sapawarga.pasuruankab.go.id/" class="btn-more" style="width: 100%; justify-content: center;">
+                <span>Desa Digital</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- ══ Bottom Navigation Bar (Mobile Only) ══ -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Navigasi utama">
+        <a href="index.html" class="bnav-item active" id="bnav-home">
+            <div class="bnav-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+            </div>
+            <span>Beranda</span>
+        </a>
+        <a href="berita.html" class="bnav-item" id="bnav-berita">
+            <div class="bnav-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+                    <path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/>
+                </svg>
+            </div>
+            <span>Berita</span>
+        </a>
+
+        <!-- Center CTA Button -->
+        <button class="bnav-item bnav-center" id="bnav-menu-btn" aria-label="Buka menu">
+            <div class="bnav-center-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </div>
+            <span>Menu</span>
+        </button>
+
+        <a href="galeri.html" class="bnav-item" id="bnav-galeri">
+            <div class="bnav-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                    <circle cx="8.5" cy="8.5" r="1.5"/>
+                    <polyline points="21 15 16 10 5 21"/>
+                </svg>
+            </div>
+            <span>Galeri</span>
+        </a>
+        <a href="#kontak" class="bnav-item" id="bnav-kontak">
+            <div class="bnav-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.25 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.16 1.1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/>
+                </svg>
+            </div>
+            <span>Kontak</span>
+        </a>
+    </nav>
+    <!-- Main Hero Wrapper with Dark Background -->
+    <div class="hero-wrapper">
+        <div class="container">
+            <!-- Header section containing titles and stats -->
+            <header class="hero-header">
+
+                <!-- Left Title Content -->
+                <div class="hero-left">
+                    <h1 class="hero-title">
+                        <div class="title-top">
+                            <span class="font-light">Pemerintahan</span> <span class="highlight">Desa</span>
+                        </div>
+                        <div class="title-bottom">
+                            <div class="establish-badge">
+                                <span class="est-text">Establish</span>
+                                <span class="est-year">2011</span>
+                            </div>
+                            <span class="agency-text">Lorem Ipsum</span>
+                        </div>
+                    </h1>
+                </div>
+
+                <!-- Right Info and Stats Content -->
+                <div class="hero-right">
+                    <p class="hero-description">
+                        we are a creative agency with several services that focused on quality and innovations for your
+                        business
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">65.517 <span class="plus">M²</span></span>
+                            <span class="stat-label">Luas<br>Wilayah</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">1.474 <span class="plus">Jiwa</span></span>
+                            <span class="stat-label">Jumlah<br>Penduduk</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val highlight-small">Pelayanan</span>
+                            <span class="stat-label">
+                                Senin - Kamis: 08.00 - 13.00<br>
+                                Jum'at: 08.00 - 11.00
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+        </div>
+    </div>
+
+    <!-- Media Section overlapping the dark and white background -->
+    <section class="media-section">
+        <div class="container">
+            <div class="media-wrapper">
+                <!-- YouTube Video Embed -->
+                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/kg5cOgSaBDc?autoplay=0&rel=0"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen style="border: none; width: 100%; height: 100%;">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visi Misi Section -->
+    <section class="visi-misi-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="pill-badge">VISI MISI</span>
+                <h2 class="section-title">Visi Misi</h2>
+                <p class="section-subtitle">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed <br>
+                    do eiusmod tempor incididunt ut labore
+                </p>
+            </div>
+
+            <!-- Section Content -->
+            <div class="visi-misi-grid">
+                <!-- Left: Image -->
+                <div class="grid-media">
+                    <img src="img/vm.jpg" alt="Agriculture activities" class="grid-image">
+                </div>
+
+                <!-- Right: Content -->
+                <div class="grid-content">
+                    <h3 class="content-title">
+                        Lorem ipsum dolor sit amet, <br>
+                        consectetur adipiscing elit, sed do
+                    </h3>
+                    <p class="content-desc">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam.
+                    </p>
+
+                    <ul class="misi-list">
+                        <li class="misi-item">
+                            <span class="misi-number">1</span>
+                            <div class="misi-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. do eiusmod tempor incididunt
+                            </div>
+                        </li>
+                        <li class="misi-item">
+                            <span class="misi-number">2</span>
+                            <div class="misi-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. do eiusmod tempor incididunt ut
+                                labore et dolore
+                            </div>
+                        </li>
+                        <li class="misi-item">
+                            <span class="misi-number">3</span>
+                            <div class="misi-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. do eiusmod tepor
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structure Section -->
+    <section class="structure-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="pill-badge">STRUCTURE</span>
+                <h2 class="section-title">Struktur Organisasi</h2>
+                <p class="section-subtitle">
+                    Susunan kepengurusan dan tata kelola organisasi yang profesional <br>
+                    untuk mewujudkan visi dan misi kami.
+                </p>
+            </div>
+
+            <!-- Organizational Chart Layout -->
+            <div class="structure-grid">
+                <!-- Leader -->
+                <div class="structure-leader">
+                    <div class="member-card main-leader">
+                        <div class="member-image">
+                            <img src="img/ft4.png" alt="Leader">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap, Gelar</h4>
+                            <span>Kepala Desa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Staff Grid -->
+                <div class="structure-members">
+                    <!-- Member 1 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft2.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Sekretaris Desa</span>
+                        </div>
+                    </div>
+                    <!-- Member 2 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft1.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Bendahara Desa</span>
+                        </div>
+                    </div>
+                    <!-- Member 3 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft3.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Kaur Perencanaan</span>
+                        </div>
+                    </div>
+                    <!-- Member 4 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft4.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Kaur Keuangan</span>
+                        </div>
+                    </div>
+                    <!-- Member 5 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft1.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Kasi Pemerintahan</span>
+                        </div>
+                    </div>
+                    <!-- Member 6 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft2.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Kasi Kesejahteraan</span>
+                        </div>
+                    </div>
+                    <!-- Member 7 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="img/ft3.png" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Kasi Pelayanan</span>
+                        </div>
+                    </div>
+                    <!-- Member 8 -->
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="placeholder.jpg" alt="Member">
+                        </div>
+                        <div class="member-info">
+                            <h4>Nama Lengkap</h4>
+                            <span>Kepala Dusun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More Button -->
+            <div class="section-footer">
+                <a href="struktur.html" class="btn-more">
+                    <span>Selengkapnya</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="pill-badge">BERITA</span>
+                <h2 class="section-title">Berita Terbaru</h2>
+                <p class="section-subtitle">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed <br>
+                    do eiusmod tempor incididunt ut labore
+                </p>
+            </div>
+
+            <!-- News Grid Layout -->
+            <div class="news-grid">
+                <!-- Left Column: Featured & Sub-grid -->
+                <div class="news-left">
+                    <!-- Featured News Card -->
+                    <div class="news-card featured">
+                        <img src="img/main.jpeg" alt="Featured News" class="card-bg">
+                        <div class="card-overlay">
+                            <div class="overlay-top">
+                                <span class="cat-badge-blue">Lorem Ipsum</span>
+                                <span class="news-date-white">5 Desember 2025</span>
+                            </div>
+                            <h3 class="overlay-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit. sed do
+                                eiusmod tempor incididunt ut labore et dolore</h3>
+                            <p class="overlay-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                    </div>
+
+                    <!-- Sub-grid of Small Cards -->
+                    <div class="news-sub-grid">
+                        <!-- Small Card 1 -->
+                        <div class="news-card small">
+                            <div class="card-media">
+                                <img src="img/brt1.jpeg" alt="News">
+                            </div>
+                            <div class="card-content">
+                                <span class="cat-badge-blue">Lorem Ipsum</span>
+                                <h3 class="card-title-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                </h3>
+                                <p class="card-desc-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                                    do eiusmod tempor incididunt</p>
+                                <span class="news-date-gray">15 Desember 2025</span>
+                            </div>
+                        </div>
+                        <!-- Small Card 2 -->
+                        <div class="news-card small">
+                            <div class="card-media">
+                                <img src="img/brt0.jpeg" alt="News">
+                            </div>
+                            <div class="card-content">
+                                <span class="cat-badge-blue">Lorem Ipsum</span>
+                                <h3 class="card-title-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                </h3>
+                                <p class="card-desc-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                                    do eiusmod tempor incididunt</p>
+                                <span class="news-date-gray">15 Desember 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Vertical List -->
+                <div class="news-right">
+                    <div class="news-list">
+                        <!-- List Item 1 -->
+                        <div class="news-list-item">
+                            <span class="cat-badge-blue">Lorem Ipsum</span>
+                            <h3 class="list-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                            <p class="list-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua.</p>
+                            <span class="news-date-gray">15 Desember 2025</span>
+                        </div>
+                        <!-- List Item 2 -->
+                        <div class="news-list-item">
+                            <span class="cat-badge-blue">Lorem Ipsum</span>
+                            <h3 class="list-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                            <p class="list-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua.</p>
+                            <span class="news-date-gray">15 Desember 2025</span>
+                        </div>
+                        <!-- List Item 3 -->
+                        <div class="news-list-item">
+                            <span class="cat-badge-blue">Lorem Ipsum</span>
+                            <h3 class="list-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                            <p class="list-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua.</p>
+                            <span class="news-date-gray">15 Desember 2025</span>
+                        </div>
+                        <!-- List Item 4 -->
+                        <div class="news-list-item">
+                            <span class="cat-badge-blue">Lorem Ipsum</span>
+                            <h3 class="list-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+                            <p class="list-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua.</p>
+                            <span class="news-date-gray">15 Desember 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Footer -->
+            <div class="section-footer">
+                <a href="berita.html" class="btn-more">
+                    <span>Selengkapnya</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features & Services Section -->
+    <section class="features-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="pill-badge">MENU</span>
+                <h2 class="section-title">Fitur dan Layanan</h2>
+                <p class="section-subtitle">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed <br>
+                    do eiusmod tempor incididunt ut labore
+                </p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="feature-tabs">
+                <button class="tab-btn active" onclick="openTab(event, 'pengumuman')">
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 5L6 9H2V15H6L11 19V5Z M15.54 8.46a5 5 0 0 1 0 7.07" />
+                        </svg>
+                    </div>
+                    <span>Pengumuman</span>
+                </button>
+                <button class="tab-btn" onclick="openTab(event, 'kalender')">
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                    </div>
+                    <span>Kalender</span>
+                </button>
+                <button class="tab-btn" onclick="openTab(event, 'laporan')">
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                            <polyline points="10 9 9 9 8 9" />
+                        </svg>
+                    </div>
+                    <span>Laporan</span>
+                </button>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Tab Contents -->
+            <div id="pengumuman" class="tab-content active">
+                <div class="feature-content-grid">
+                    <div class="feature-info">
+                        <h3 class="feature-display-title">Pengumuman</h3>
+                        <p class="feature-display-desc">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.
+                        </p>
+                        <a href="#" class="btn-more">
+                            <span>Selengkapnya</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="feature-list">
+                        <!-- Announcement Card 1 -->
+                        <div class="feature-card">
+                            <div class="card-header-meta">
+                                <span class="cat-badge-orange">Lorem Ipsum</span>
+                                <span class="card-date">21 Jan 2026 16:00</span>
+                            </div>
+                            <div class="card-title-row">
+                                <svg class="card-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M11 5L6 9H2V15H6L11 19V5Z M15.54 8.46a5 5 0 0 1 0 7.07" />
+                                </svg>
+                                <h4>Lorem ipsum dolor sit amet consectetur</h4>
+                            </div>
+                            <div class="card-line"></div>
+                            <p class="card-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                        <!-- Announcement Card 2 -->
+                        <div class="feature-card">
+                            <div class="card-header-meta">
+                                <span class="cat-badge-orange">Lorem Ipsum</span>
+                                <span class="card-date">21 Jan 2026 16:00</span>
+                            </div>
+                            <div class="card-title-row">
+                                <svg class="card-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M11 5L6 9H2V15H6L11 19V5Z M15.54 8.46a5 5 0 0 1 0 7.07" />
+                                </svg>
+                                <h4>Lorem ipsum dolor sit amet consectetur</h4>
+                            </div>
+                            <div class="card-line"></div>
+                            <p class="card-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="kalender" class="tab-content">
+                <div class="feature-content-grid">
+                    <div class="feature-info">
+                        <h3 class="feature-display-title">Kalender</h3>
+                        <p class="feature-display-desc">
+                            Jadwal kegiatan dan agenda penting desa untuk memastikan koordinasi yang lancar di seluruh
+                            lapisan masyarakat.
+                        </p>
+                        <a href="agenda.html" class="btn-more">
+                            <span>Selengkapnya</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="feature-list">
+                        <div class="feature-card">
+                            <div class="card-header-meta">
+                                <span class="cat-badge-blue">Agenda</span>
+                                <span class="card-date">25 Jan 2026</span>
+                            </div>
+                            <div class="card-title-row">
+                                <svg class="card-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                <h4>Musyawarah Dusun (Musdus)</h4>
+                            </div>
+                            <div class="card-line"></div>
+                            <p class="card-excerpt">Pembahasan rencana pembangunan jangka menengah di tingkat dusun
+                                untuk aspirasi warga.</p>
+                        </div>
+                        <!-- Second Kalender Card -->
+                        <div class="feature-card">
+                            <div class="card-header-meta">
+                                <span class="cat-badge-blue">Kegiatan</span>
+                                <span class="card-date">28 Jan 2026</span>
+                            </div>
+                            <div class="card-title-row">
+                                <svg class="card-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                <h4>Penyuluhan Kesehatan Masyarakat</h4>
+                            </div>
+                            <div class="card-line"></div>
+                            <p class="card-excerpt">Kegiatan rutin bulanan untuk memberikan edukasi kesehatan bagi
+                                lansia dan balita di balai desa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="laporan" class="tab-content">
+                <div class="feature-content-grid">
+                    <div class="feature-info">
+                        <h3 class="feature-display-title">Laporan</h3>
+                        <p class="feature-display-desc">
+                            Transparansi pengelolaan dana dan program desa yang dapat diakses oleh seluruh warga kapan
+                            saja.
+                        </p>
+                        <a href="laporan.html" class="btn-more">
+                            <span>Selengkapnya</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="feature-list">
+                        <div class="feature-card">
+                            <div class="card-header-meta">
+                                <span class="cat-badge-green">Transparansi</span>
+                                <span class="card-date">Januari 2026</span>
+                            </div>
+                            <div class="card-title-row">
+                                <svg class="card-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                </svg>
+                                <h4>Laporan Realisasi APBDes Tahap 1</h4>
+                            </div>
+                            <div class="card-line"></div>
+                            <p class="card-excerpt">Detail penggunaan anggaran belanja desa untuk proyek infrastruktur
+                                dan pemberdayaan.</p>
+                        </div>
+                        <!-- Second Laporan Card -->
+                        <div class="feature-card">
+                            <div class="card-header-meta">
+                                <span class="cat-badge-green">Keuangan</span>
+                                <span class="card-date">Desember 2025</span>
+                            </div>
+                            <div class="card-title-row">
+                                <svg class="card-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                </svg>
+                                <h4>Laporan Tahunan Program Desa 2025</h4>
+                            </div>
+                            <div class="card-line"></div>
+                            <p class="card-excerpt">Ringkasan seluruh pencapaian program desa dan evaluasi kinerja
+                                selama satu tahun anggaran.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tab Script -->
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="pill-badge">GALERI</span>
+                <h2 class="section-title">Galeri</h2>
+                <p class="section-subtitle">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed <br>
+                    do eiusmod tempor incididunt ut labore
+                </p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Row 1 -->
+                <div class="gallery-row">
+                    <div class="gallery-item wide">
+                        <img src="img/main.jpeg" alt="Gallery 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/brt3.png" alt="Gallery 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/brt2.jpeg" alt="Gallery 3">
+                    </div>
+                    <div class="gallery-item placeholder-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="gallery-row">
+                    <div class="gallery-item">
+                        <img src="img/p.jpg" alt="Gallery 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/vm.jpg" alt="Gallery 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/brt1.jpeg" alt="Gallery 6">
+                    </div>
+                    <div class="gallery-item placeholder-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Footer -->
+            <div class="section-footer">
+                <a href="galeri.html" class="btn-more">
+                    <span>Selengkapnya</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer" id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Info -->
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <img src="placeholder.jpg" alt="Logo Desa" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <span class="village-name">Desa Ketegan</span>
+                            <span class="district-name">Kab. Pasuruan</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        Portal informasi resmi Desa Ketegan. Berkomitmen untuk memberikan pelayanan publik yang transparan, inovatif, dan terpercaya bagi seluruh masyarakat.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="footer-nav">
+                    <h4>Pintasan</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="berita.html">Berita</a></li>
+                        <li><a href="galeri.html">Galeri</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4>Hubungi Kami</h4>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Desa Ketegan<br>Kab. Pasuruan</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>(031) 1234-5678</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>info@ketegan.desa.id</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pemerintah Desa Ketegan. Hak Cipta Dilindungi.</p>
+                <div class="footer-legal">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mega Menu Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Theme Toggle Logic
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+            
+            // Check for saved theme
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                body.classList.add(savedTheme);
+            }
+
+            themeToggle.addEventListener('click', () => {
+                body.classList.toggle('dark-theme');
+                const currentTheme = body.classList.contains('dark-theme') ? 'dark-theme' : '';
+                localStorage.setItem('theme', currentTheme);
+            });
+
+            const sidebarLinks = document.querySelectorAll('.mega-sidebar .sidebar-link');
+            const contentGrids = document.querySelectorAll('.mega-content-grid');
+
+            sidebarLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    sidebarLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                    const targetId = this.getAttribute('data-target');
+                    contentGrids.forEach(grid => grid.classList.remove('active'));
+                    if (targetId) {
+                        const targetGrid = document.getElementById(targetId);
+                        if (targetGrid) targetGrid.classList.add('active');
+                    }
+                });
+            });
+
+            // ── Mobile Drawer Logic ──
+            const hamburgerBtn = document.getElementById('hamburger-btn');
+            const closeDrawer  = document.getElementById('close-drawer');
+            const mobileDrawer = document.getElementById('mobile-drawer');
+            const mobileOverlay= document.getElementById('mobile-overlay');
+
+            function openDrawer() {
+                mobileDrawer.classList.add('open');
+                document.body.classList.add('drawer-open');
+                mobileOverlay.classList.add('show');
+                body.style.overflow = 'hidden';
+                hamburgerBtn.setAttribute('aria-expanded', 'true');
+                hamburgerBtn.classList.add('active');
+            }
+            function closeDrawerFn() {
+                mobileDrawer.classList.remove('open');
+                document.body.classList.remove('drawer-open');
+                mobileOverlay.classList.remove('show');
+                body.style.overflow = '';
+                hamburgerBtn.setAttribute('aria-expanded', 'false');
+                hamburgerBtn.classList.remove('active');
+            }
+
+            hamburgerBtn.addEventListener('click', openDrawer);
+            closeDrawer.addEventListener('click', closeDrawerFn);
+            mobileOverlay.addEventListener('click', closeDrawerFn);
+
+            // Close drawer on link click
+            document.querySelectorAll('.mobile-nav-link, .mobile-sub-link').forEach(link => {
+                link.addEventListener('click', closeDrawerFn);
+            });
+
+            // ── Mobile Accordion Logic (top-level: Profil, Fitur, Semua Menu) ──
+            document.querySelectorAll('.mobile-accordion-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const accordion = this.closest('.mobile-accordion');
+                    const isOpen = accordion.classList.contains('open');
+                    // Close all top-level accordions + reset nested mega-groups inside them
+                    document.querySelectorAll('.mobile-accordion').forEach(a => {
+                        a.classList.remove('open');
+                        // Also close any nested mega-groups when parent accordion collapses
+                        a.querySelectorAll('.mobile-mega-group').forEach(g => g.classList.remove('open'));
+                    });
+                    // Toggle clicked
+                    if (!isOpen) accordion.classList.add('open');
+                });
+            });
+
+            // ── Mobile Mega Group Logic (nested sub-groups inside "Semua Menu") ──
+            document.querySelectorAll('.mobile-mega-group-btn').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.stopPropagation(); // Prevent bubbling to top-level accordion
+                    const group = this.closest('.mobile-mega-group');
+                    group.classList.toggle('open');
+                });
+            });
+
+            // ── Bottom Nav: Menu button opens drawer ──
+            const bnavMenuBtn = document.getElementById('bnav-menu-btn');
+            if (bnavMenuBtn) {
+                bnavMenuBtn.addEventListener('click', function() {
+                    const isOpen = mobileDrawer.classList.contains('open');
+                    if (isOpen) {
+                        closeDrawerFn();
+                        bnavMenuBtn.classList.remove('menu-open');
+                    } else {
+                        openDrawer();
+                        bnavMenuBtn.classList.add('menu-open');
+                    }
+                });
+                // Sync when drawer is closed via overlay / close button
+                mobileOverlay.addEventListener('click', () => bnavMenuBtn.classList.remove('menu-open'));
+                closeDrawer.addEventListener('click',   () => bnavMenuBtn.classList.remove('menu-open'));
+            }
+        });
+    </script>
+    <script src="accessibility.js"></script>
+</body>
+</html>
